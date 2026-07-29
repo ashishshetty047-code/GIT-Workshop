@@ -1,0 +1,36 @@
+git --version                                                                                                                
+   4 ls -l                                                                                                                        
+   5 ls -ltr                                                                                                                      
+   6 git init                                                                                                                     
+   7 dir                                                                                                                          
+   8 dir                                                                                                                          
+   9 git init                                                                                                                     
+  10 Get-ChildItem -Force                                                                                                         
+  11 git status                                                                                                                   
+  12 dir -Force                                                                                                                   
+  13 git status                                                                                                                   
+  14 git status                                                                                                                   
+  15 git init                                                                                                                     
+  16 dir -Force                                                                                                                   
+  17 clear                                                                                                                        
+  18 git status                                                                                                                   
+  19 ls                                                                                                                           
+  20 dir                                                                                                                          
+  21 testing.py                                                                                                                   
+  22 dir                                                                                                                          
+  23 clear                                                                                                                        
+  24 git add testing.py                                                                                                           
+  25 git status                                                                                                                   
+  26 git rm --cached                                                                                                              
+  27 git rm --cached testing.py                                                                                                   
+  28 git status                                                                                                                   
+  29 clear                                                                                                                        
+  30 git add testing.py                                                                                                           
+  31 git status                                                                                                                   
+  32 git commit -m "testing.py"                                                                                                   
+  33 git commit -m "added testing.py"                                                                                             
+  34 git config --global user.name "Ashishh Shetty"                                                                               
+  35 git config --global user.email "ashishshetty047@gmail.com"                                                                   
+  36 git config --global --list                                                                                                   
+  37 git commit -m "Added testing.py"                                                                                             
+  38 git status 
